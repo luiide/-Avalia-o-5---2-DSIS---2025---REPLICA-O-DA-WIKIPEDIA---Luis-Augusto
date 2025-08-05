@@ -1,0 +1,284 @@
+body{
+font-family: sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: aliceblue;
+      color: #181212;
+    }
+
+    header, footer {
+      background-color: #eaeaea;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #eaeaea;
+      padding: 10px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      justify-content: center ;
+      margin: 0;
+      padding: 0;
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+    }
+    main {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: white;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+    }
+
+    h1, h2 {
+      color: #1a1a1a;
+    }
+
+    /* Estilos para o modo escuro */
+    body.dark-mode {
+      background-color: #121212;
+      color: #e0e0e0;
+    }
+
+    body.dark-mode header,
+    body.dark-mode footer,
+    body.dark-mode nav {
+      background-color: #1f1f1f;
+    }
+
+    body.dark-mode nav a {
+      color: #ccc;
+    }
+
+    body.dark-mode main {
+      background-color: #222;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    }
+
+    body.dark-mode h1,
+    body.dark-mode h2 {
+      color: #f0f0f0;
+    }
+
+    /* Estilo do botão */
+    #toggle-dark-mode {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      z-index: 10000;
+      padding: 9px 25px;
+      background-color: #0077cc;
+      border: none;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    #toggle-dark-mode:hover {
+      background-color: #005fa3;
+    }
+
+    /* Estilo da citação */
+    #citacao {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #f0f0f0;
+      border-left: 5px solid #0077cc;
+    }
+
+    #citacao blockquote {
+      margin: 0;
+      font-style: italic;
+      color: #333;
+    }
+
+    #citacao cite {
+      display: block;
+      margin-top: 10px;
+      text-align: right;
+      font-style: normal;
+      color: #555;
+    }
+
+    /* Citação modo escuro */
+    body.dark-mode #citacao {
+      background-color: #222;
+      border-color: #66aaff;
+    }
+
+    body.dark-mode #citacao blockquote {
+      color: #ccc;
+    }
+
+    body.dark-mode #citacao cite {
+      color: #aaa;
+    }
+    
+     /* Estilo da citaçãoInportante */
+    #citacaoInportante {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #f0f0f0;
+      border-left: 5px solid #0077cc;
+    }
+
+    #citacaoInportante blockquote {
+      margin: 0;
+      font-style: italic;
+      color: #333;
+    }
+
+    #citacaoInportante cite {
+      display: block;
+      margin-top: 10px;
+      text-align: right;
+      font-style: normal;
+      color: #555;
+    }
+
+    /* Citação modo escuro */
+    body.dark-mode #citacaoInportante {
+      background-color: #222;
+      border-color: #66aaff;
+    }
+
+    body.dark-mode #citacaoInportante blockquote {
+      color: #ccc;
+    }
+
+    body.dark-mode #citacaoInportante cite {
+      color: #aaa;
+    }
+
+    
+#biografia-visual-1{
+  border: 2px solid #060505;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: #fffdfd;
+  max-width: 450px;
+  margin: 20px auto;
+}
+
+/* Modo escuro */
+body.dark-mode #biografia-visual-1 {
+  background-color: #181827;
+  border-color: #f9f8f4;
+}
+
+
+/* Fundo alternado: ímpar e par */
+main section:nth-child(odd) {
+  background-color: #f9f9f9;
+}
+
+main section:nth-child(even) {
+  background-color: #e6f0ff;
+}
+
+/* Modo escuro: mesma estrutura com cores adaptadas */
+body.dark-mode main section:nth-child(odd) {
+  background-color: #1e1e1e;
+  border-color: #444;
+}
+
+body.dark-mode main section:nth-child(even) {
+  background-color: #2b2b2b;
+  border-color: #444;
+}
+
+/* tabela */
+table {
+  width: 80%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+thead {
+  background-color: #0077cc;
+  color: white;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f0f0f0;
+}
+
+/* Responsividade: para telas pequenas, a tabela ocupa quase toda a largura */
+@media (max-width: 600px) {
+  table {
+    width: 95%;          
+    margin: 10px auto;   
+  }
+}
+
+/* Modo escuro */
+body.dark-mode table {
+  border-color: #555;
+}
+
+body.dark-mode thead {
+  background-color: #99004f;
+}
+
+body.dark-mode th,
+body.dark-mode td {
+  color: #ddd;
+  border-color: #444;
+}
+
+body.dark-mode tbody tr:nth-child(even) {
+  background-color: #0f0f0e;
+}
+#curiosidade ul {
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  list-style-type: square; /* Pode ser circle, disc, decimal... */
+  margin-left: 20px;
+  padding-left: 0;
+}
+
+#curiosidade li {
+  margin-bottom: 8px;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+
+ a {
+      color: blue; /* cor normal do link */
+      text-decoration: none;
+      transition: color 0.3s ease; /* animação suave */
+    }
+
+    a:hover {
+      color: red; /* cor ao passar o mouse */
+    }
+.imagem1{
+  display: block;        /* necessário para que a margem funcione */        /* centraliza horizontalmente */
+  justify-content: center;
+}
+.imagem{
+    justify-content: center;
+}
